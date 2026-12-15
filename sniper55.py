@@ -18,12 +18,13 @@ OUT=os.path.join(BASE,"backlog.csv")
 REST="https://api.binance.us/api/v3"
 TRAP_SCORE,TRAP_AGREE=70.0,0.90
 def fetch(sym,tf):
-    import subprocess, time as _time
+    import time as _time
     url=f"{REST}/klines?symbol={sym}&interval={tf}&limit=150"
     for _try in range(4):
         try:
-            out=subprocess.run(["curl","-s","-m","20",url],capture_output=True,text=True,timeout=25)
-            return json.loads(out.stdout)
+            req=urllib.request.Request(url,headers={"User-Agent":"sniper55"})
+            with urllib.request.urlopen(req,timeout=20) as r:
+                return json.loads(r.read())
         except Exception:
             if _try==3: raise
             _time.sleep(2)
