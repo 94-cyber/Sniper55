@@ -1,0 +1,5 @@
+candle_start,symbol,timeframe,price,raw,psych,combine,trap,v2_call,bucket,action,expected_close,judge_at,result_close,result,one_pick,fair_prob,fair_odds,ud_base_est,ud_over_odds,ud_under_odds,backlog_t1,backlog_t1_dir,backlog_t1_odds,backlog_t1_stake,backlog_t1_result,backlog_t1_pnl,backlog_t2,backlog_t2_dir,backlog_t2_odds,backlog_t2_stake,backlog_t2_result,backlog_t2_pnl
+2026-12-14 23:50,BTCUSDT,5m,44454.23,-34,-34,-34,False,DOWN,hidden,follow,44369.27,2026-12-14 23:55,,,,0.140,7.13,44342.64,0.98,12.00,,,,,,,,,,,,
+2026-12-14 23:45,BTCUSDT,15m,44454.23,-48,-48,-47,False,DOWN,hidden,follow,44356.46,2026-12-15 00:00,,,1,0.231,4.32,44329.83,1.07,8.40,SKIP,,,,,,SKIP,,,,,
+2026-12-14 23:50,ETHUSDT,5m,1375.38,-40,-40,-40,False,DOWN,hidden,follow,1372.35,2026-12-14 23:55,,,,0.052,19.19,1371.53,0.96,12.00,,,,,,,,,,,,
+2026-12-14 23:45,ETHUSDT,15m,1375.34,-35,-35,-35,False,DOWN,hidden,follow,1371.35,2026-12-15 00:00,,,,0.098,10.23,1370.53,0.98,12.00,,,,,,,,,,,,
